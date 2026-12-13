@@ -5,6 +5,12 @@
 -- ==========================================
 
 
+-- STEP 0: CREATE AND SELECT DATABASE
+
+CREATE DATABASE IF NOT EXISTS student_management;
+USE student_management;
+
+
 -- STEP 1: CREATE STUDENTS TABLE
 
 CREATE TABLE students (
@@ -27,6 +33,7 @@ INSERT INTO students VALUES
 (4, 'Neha', 21, 'Female', 'Noida', 'MCA', 68),
 (5, 'Rohit', 23, 'Male', 'Lucknow', 'BCA', 55),
 (6, 'karu', 24, 'Male', 'Mumbai', 'MBA', 87);
+
 
 -- STEP 3: DISPLAY ALL STUDENT RECORDS
 
