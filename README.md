@@ -89,19 +89,50 @@ The project contains 6 sample student records from different cities and courses.
 
 - `student_management.sql` – Contains table creation, sample data, and SQL queries.
 - `README.md` – Contains project documentation.
-
 ## 9. Screenshots / Output
 
-Add actual screenshots of your SQL execution results here.
-
 ### Student Records Output
-Add screenshot of all student records.
+Query: `SELECT * FROM students;`
+
+```
++------------+--------------+------+--------+---------+--------+-------+
+| student_id | student_name | age  | gender | city    | course | marks |
++------------+--------------+------+--------+---------+--------+-------+
+|          1 | Rahul        |   21 | Male   | Noida   | BCA    |    85 |
+|          2 | Amit         |   22 | Male   | Delhi   | MCA    |    75 |
+|          3 | Priya        |   20 | Female | Patna   | BCA    |    92 |
+|          4 | Neha         |   21 | Female | Noida   | MCA    |    68 |
+|          5 | Rohit        |   23 | Male   | Lucknow | BCA    |    55 |
+|          6 | karu         |   24 | Male   | Mumbai  | MBA    |    87 |
++------------+--------------+------+--------+---------+--------+-------+
+6 rows in set
+```
 
 ### Student Search Output
-Add screenshot showing student search results.
+Query: `SELECT * FROM students WHERE student_name = 'Rahul';`
+
+```
++------------+--------------+------+--------+-------+--------+-------+
+| student_id | student_name | age  | gender | city  | course | marks |
++------------+--------------+------+--------+-------+--------+-------+
+|          1 | Rahul        |   21 | Male   | Noida | BCA    |    85 |
++------------+--------------+------+--------+-------+--------+-------+
+1 row in set
+```
 
 ### Course-wise Student Count
-Add screenshot showing course-wise student counts.
+Query: `SELECT course, COUNT(*) AS total_students FROM students GROUP BY course;`
+
+```
++--------+----------------+
+| course | total_students |
++--------+----------------+
+| BCA    |              3 |
+| MCA    |              2 |
+| MBA    |              1 |
++--------+----------------+
+3 rows in set
+```
 
 ## 10. Concepts Used
 
